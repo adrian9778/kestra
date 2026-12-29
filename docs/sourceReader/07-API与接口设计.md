@@ -337,8 +337,8 @@ multipart 校验失败 ──▶ MultipartUtils.guard 包装 ──▶ 400
 
 | 验证项 | 方法 | 结果 |
 |---|---|---|
-| 锚点解析 | sr_tools verify（Java 记法） | 全部有效（见 §3.2） |
-| 结构自检 | verify_docs.py | 本文档无结构性错误 |
+| 锚点解析 | 逐处打开源码核对（符号+偏移） | 全部有效（见 §3.2） |
+| 结构自检 | 断链/表格列数/mermaid 图量逐一核对 | 本文档无结构性错误 |
 | 路由前缀枚举 | `grep @Controller` 全量 | 34 个控制器，前缀见 §1.1 |
 | 安全注解统计 | `grep @Secured @HasAnyPermission` | `ExecutionController`/`FlowController` 均 0 命中 |
 

@@ -156,6 +156,17 @@ kestra:
     # Automatically loads all tutorial flows at startup.
     enabled: true
 
+  sso:
+    enabled: false
+    pss-db:
+      url: jdbc:postgresql://10.13.49.25:54321/pss_8081
+      driver-class-name: org.postgresql.Driver
+      username: ${PSS_DB_USERNAME:}
+      password: ${PSS_DB_PASSWORD:}
+      user-table: sb.user
+      role-table: sb.role
+      query-timeout-seconds: 5
+
   webserver:
     # Browser security response headers, added to every HTTP response (UI and API).
     # Set a value to "" to disable that single header, or security-headers.enabled to false to disable the whole filter.
